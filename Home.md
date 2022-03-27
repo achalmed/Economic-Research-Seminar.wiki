@@ -1,29 +1,4 @@
 Welcome to the Economic-Research-Seminar wiki!
----
-title: "Tesis"
-author: "E Edison Achalma Mendoza"
-date: "`r Sys.Date()`"
-output: 
-  html_document:
-    toc: yes
-    toc_float: yes
-    theme: united
-    code_download: yes
-  pdf_document:
-    toc: yes
-subtitle: Crecimiento económico y pobreza en el departamento Ayacucho, periodo 2000-2019
----
-
-<center>
-
-![](Images\0_1_Caratula\Logo.png){width=250}
-
-</center>
-
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
 
 # RESUMEN
 Fusce mauris. Vestibulum luctus nibh at lectus. Sed bibendum, nulla a faucibus
